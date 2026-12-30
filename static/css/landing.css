@@ -69,6 +69,9 @@
     color: #fff;
     font-size: 23px;
     font-weight: 600;
+    border: 0;
+    font-family: inherit;
+    cursor: pointer;
     transition: background 0.2s;
 }
 
@@ -177,4 +180,45 @@
     .lp-subtitle br { display: none; }
     .lp-preview { padding: 16px; margin-top: 48px; }
     .lp-stats { grid-template-columns: 1fr; gap: 12px; }
+}
+
+/* Video modal */
+
+.lp-modal {
+    width: min(900px, 92vw);
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    overflow: visible;
+}
+
+.lp-modal::backdrop { background: rgba(0, 0, 0, 0.7); }
+
+.lp-modal-box {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+.lp-modal-box iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.lp-modal-close {
+    position: absolute;
+    top: -44px;
+    right: 0;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #111;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
 }
